@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b5c49cdecf9c7e9a3446d6f41ffe71a5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+<div class="map-title" style="position: fixed; top: 10px; left: 10px; z-index: 9999;
+background: rgba(255,255,255,0.92); padding: 10px 12px; border-radius: 10px;
+box-shadow: 0 1px 6px rgba(0,0,0,0.2); font-size: 16px; font-weight: 700;">
+ロケ地候補（A案・当日導線）
+<div style="font-size: 12px; font-weight: 500; margin-top: 4px;">
+黒：起点　青：ロケ地①　赤：ロケ地②
+</div>
+</div>
+    
+            <div class="folium-map" id="map_b5c49cdecf9c7e9a3446d6f41ffe71a5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b5c49cdecf9c7e9a3446d6f41ffe71a5 = L.map(
+                "map_b5c49cdecf9c7e9a3446d6f41ffe71a5",
+                {
+                    center: [35.65826833333333, 139.69162763333333],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 12,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+            L.control.scale().addTo(map_b5c49cdecf9c7e9a3446d6f41ffe71a5);
+
+            
+
+        
+    
+            var tile_layer_1b20dbc51564221f1a9832253ddd80ce = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_b5c49cdecf9c7e9a3446d6f41ffe71a5);
+        
+    
+            var marker_169e2512d72bdee12d63b185d7e1130b = L.marker(
+                [35.658034, 139.701636],
+                {}
+            ).addTo(map_b5c49cdecf9c7e9a3446d6f41ffe71a5);
+        
+    
+            var icon_af54c5e57298c3815a95bdcf39887885 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "flag", "iconColor": "white", "markerColor": "black", "prefix": "glyphicon"}
+            );
+            marker_169e2512d72bdee12d63b185d7e1130b.setIcon(icon_af54c5e57298c3815a95bdcf39887885);
+        
+    
+        var popup_c6b2c4dc0d69f93cc701681b3bfb5492 = L.popup({"maxWidth": 420});
+
+        
+            var html_1adf2a46641cd0888e12c5b02ef10464 = $(`<div id="html_1adf2a46641cd0888e12c5b02ef10464" style="width: 100.0%; height: 100.0%;"> <b>渋谷駅（起点）</b><br> 基準点：渋谷駅<br> </div>`)[0];
+            popup_c6b2c4dc0d69f93cc701681b3bfb5492.setContent(html_1adf2a46641cd0888e12c5b02ef10464);
+        
+
+        marker_169e2512d72bdee12d63b185d7e1130b.bindPopup(popup_c6b2c4dc0d69f93cc701681b3bfb5492)
+        ;
+
+        
+    
+    
+            var marker_4c052ff2546faeb6230b2d66a940a457 = L.marker(
+                [35.658034, 139.701636],
+                {}
+            ).addTo(map_b5c49cdecf9c7e9a3446d6f41ffe71a5);
+        
+    
+            var div_icon_00e5ae215d32e3e82251b4b341f4558b = L.divIcon({"className": "empty", "html": "\n    \u003cdiv style=\"\n        white-space: nowrap;\n        background: rgba(255,255,255,0.88);\n        padding: 2px 6px;\n        border-radius: 6px;\n        border: 1px solid rgba(0,0,0,0.15);\n        font-size: 12px;\n        box-shadow: 0 1px 4px rgba(0,0,0,0.15);\n        \"\u003e\n        \u6e0b\u8c37\u99c5\uff08\u8d77\u70b9\uff09\n    \u003c/div\u003e\n    ", "iconAnchor": [0, -10], "iconSize": [240, 36]});
+            marker_4c052ff2546faeb6230b2d66a940a457.setIcon(div_icon_00e5ae215d32e3e82251b4b341f4558b);
+        
+    
+            var marker_4c3a407195bb0d23354e47f34ee00469 = L.marker(
+                [35.6137323, 139.7053976],
+                {}
+            ).addTo(map_b5c49cdecf9c7e9a3446d6f41ffe71a5);
+        
+    
+            var icon_b8bd1bd3f90e6cdeec3f903044df6b43 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_4c3a407195bb0d23354e47f34ee00469.setIcon(icon_b8bd1bd3f90e6cdeec3f903044df6b43);
+        
+    
+        var popup_c00d6152706818c997ffe804cd456314 = L.popup({"maxWidth": 520});
+
+        
+            var html_5f755afaf07eb31d92daff0d013b569a = $(`<div id="html_5f755afaf07eb31d92daff0d013b569a" style="width: 100.0%; height: 100.0%;"> <b>ロケ地① STUDIO RODAN（朝〜夕方）</b><br> ホームページ：<a href="http://studio-rodan.com/rodan/" target="_blank">http://studio-rodan.com/rodan/</a><br> 住所：東京都品川区荏原4-17-8<br> 撮影内容：日常パート／グループ分けダンスパート（仮）<br><br> <a href="https://www.google.com/maps/dir/?api=1&origin=%E6%B8%8B%E8%B0%B7%E9%A7%85&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E8%8D%8F%E5%8E%9F4-17-8&travelmode=driving" target="_blank">渋谷駅→ロケ地①（車ルートを開く）</a><br> Googleマップ（スポット）：<a href="https://maps.app.goo.gl/5BgsZBFbqnMd5Rjq6" target="_blank">maps.app.goo.gl</a> </div>`)[0];
+            popup_c00d6152706818c997ffe804cd456314.setContent(html_5f755afaf07eb31d92daff0d013b569a);
+        
+
+        marker_4c3a407195bb0d23354e47f34ee00469.bindPopup(popup_c00d6152706818c997ffe804cd456314)
+        ;
+
+        
+    
+    
+            var marker_f25ecb5adf72221980149fdc1d3c300e = L.marker(
+                [35.6137323, 139.7053976],
+                {}
+            ).addTo(map_b5c49cdecf9c7e9a3446d6f41ffe71a5);
+        
+    
+            var div_icon_d6d5796d39e41183501cefa52e82a453 = L.divIcon({"className": "empty", "html": "\n    \u003cdiv style=\"\n        white-space: nowrap;\n        background: rgba(255,255,255,0.88);\n        padding: 2px 6px;\n        border-radius: 6px;\n        border: 1px solid rgba(0,0,0,0.15);\n        font-size: 12px;\n        box-shadow: 0 1px 4px rgba(0,0,0,0.15);\n        \"\u003e\n        \u30ed\u30b1\u5730\u2460 STUDIO RODAN\n    \u003c/div\u003e\n    ", "iconAnchor": [0, -10], "iconSize": [240, 36]});
+            marker_f25ecb5adf72221980149fdc1d3c300e.setIcon(div_icon_d6d5796d39e41183501cefa52e82a453);
+        
+    
+            var marker_f5295d6c7a9a6e8f4aec4c5c4805d773 = L.marker(
+                [35.7030387, 139.6678493],
+                {}
+            ).addTo(map_b5c49cdecf9c7e9a3446d6f41ffe71a5);
+        
+    
+            var icon_ba341908086218f33709f30aff61a7ce = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_f5295d6c7a9a6e8f4aec4c5c4805d773.setIcon(icon_ba341908086218f33709f30aff61a7ce);
+        
+    
+        var popup_efbbab4440cccc1aee2000be71befd8f = L.popup({"maxWidth": 520});
+
+        
+            var html_5f43052fd2584d7dcb24839bdad01743 = $(`<div id="html_5f43052fd2584d7dcb24839bdad01743" style="width: 100.0%; height: 100.0%;"> <b>ロケ地② ドールアップ1st（白ホリ）（夕方〜夜）</b><br> ホームページ：<a href="https://dollup.jp/" target="_blank">https://dollup.jp/</a><br> 住所：東京都中野区中野2-19-2<br> 撮影内容：全員ダンスパート<br><br> <a href="https://www.google.com/maps/dir/?api=1&origin=%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E8%8D%8F%E5%8E%9F4-17-8&destination=%E6%9D%B1%E4%BA%AC%E9%83%BD%E4%B8%AD%E9%87%8E%E5%8C%BA%E4%B8%AD%E9%87%8E2-19-2&travelmode=driving" target="_blank">ロケ地①→ロケ地②（車ルートを開く）</a><br> Googleマップ（スポット）：<a href="https://maps.app.goo.gl/ZSjHXA1cwP5sCWuu7" target="_blank">maps.app.goo.gl</a> </div>`)[0];
+            popup_efbbab4440cccc1aee2000be71befd8f.setContent(html_5f43052fd2584d7dcb24839bdad01743);
+        
+
+        marker_f5295d6c7a9a6e8f4aec4c5c4805d773.bindPopup(popup_efbbab4440cccc1aee2000be71befd8f)
+        ;
+
+        
+    
+    
+            var marker_627c9357a20aeb67f9da1378ff6d3dac = L.marker(
+                [35.7030387, 139.6678493],
+                {}
+            ).addTo(map_b5c49cdecf9c7e9a3446d6f41ffe71a5);
+        
+    
+            var div_icon_3b36e78384915267672be6196f8e17c1 = L.divIcon({"className": "empty", "html": "\n    \u003cdiv style=\"\n        white-space: nowrap;\n        background: rgba(255,255,255,0.88);\n        padding: 2px 6px;\n        border-radius: 6px;\n        border: 1px solid rgba(0,0,0,0.15);\n        font-size: 12px;\n        box-shadow: 0 1px 4px rgba(0,0,0,0.15);\n        \"\u003e\n        \u30ed\u30b1\u5730\u2461 \u30c9\u30fc\u30eb\u30a2\u30c3\u30d71st\uff08\u767d\u30db\u30ea\uff09\n    \u003c/div\u003e\n    ", "iconAnchor": [0, -10], "iconSize": [240, 36]});
+            marker_627c9357a20aeb67f9da1378ff6d3dac.setIcon(div_icon_3b36e78384915267672be6196f8e17c1);
+        
+    
+            map_b5c49cdecf9c7e9a3446d6f41ffe71a5.fitBounds(
+                [[35.658034, 139.701636], [35.6137323, 139.7053976], [35.7030387, 139.6678493]],
+                {"padding": [40, 40]}
+            );
+        
+</script>
+</html>
